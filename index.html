@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kiesel & Bohne — Röstkaffee aus Lindenberg</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="wrap">
+      <span class="mark">Kiesel &amp; Bohne</span>
+      <nav>
+        <a href="#sorten">Sorten</a>
+        <a href="#timer">Brühtimer</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <p class="eyebrow">Handröstung · kleine Chargen</p>
+        <h1>Kaffee, so frisch<br>wie er nur sein kann.</h1>
+        <p class="lead">Wir rösten in Fünf-Kilo-Chargen, jede Woche neu. Kein Lager, kein Umweg — von der Rösttrommel direkt in deine Tasse.</p>
+        <a class="btn" href="#sorten">Sorten entdecken</a>
+      </div>
+    </section>
+
+    <section id="sorten" class="beans">
+      <div class="wrap">
+        <h2>Diese Woche in der Trommel</h2>
+        <div class="bean-grid">
+          <article class="bean-card">
+            <span class="bean-tag">Hell geröstet</span>
+            <h3>Finca Alta</h3>
+            <p>Kolumbien · Zitrus, brauner Zucker, floral</p>
+          </article>
+          <article class="bean-card">
+            <span class="bean-tag">Mittel geröstet</span>
+            <h3>Yirgacheffe</h3>
+            <p>Äthiopien · Beeren, Bergamotte, Honig</p>
+          </article>
+          <article class="bean-card">
+            <span class="bean-tag">Dunkel geröstet</span>
+            <h3>Sumatra Nacht</h3>
+            <p>Indonesien · Dunkle Schokolade, Erde, Zeder</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="timer" class="timer-section">
+      <div class="wrap timer-inner">
+        <div class="timer-text">
+          <h2>Brühtimer</h2>
+          <p>Für eine V60 mit 15 g Kaffee empfehlen wir eine Brühzeit von 2:30 Minuten. Starte den Timer und wir sagen dir, wann's fertig ist.</p>
+          <div class="timer-controls">
+            <button id="startBtn" class="btn">Start</button>
+            <button id="resetBtn" class="btn btn-ghost">Zurücksetzen</button>
+          </div>
+        </div>
+        <div class="timer-display">
+          <span id="timeLeft">2:30</span>
+          <span id="timerStatus" class="timer-status">bereit</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="kontakt" class="site-footer">
+    <div class="wrap">
+      <p>Kiesel &amp; Bohne · Musterstraße 4 · 88161 Lindenberg</p>
+      <p>Öffnungszeiten: Di–Sa, 8–18 Uhr</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
